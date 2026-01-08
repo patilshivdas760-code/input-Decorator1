@@ -1,0 +1,32 @@
+<div class="conatiner-fluid mb-3 mt-2">
+  <mat-card class="example-card">
+    <mat-card-header>
+      <div mat-card-avatar class="example-header-image"></div>
+      <mat-card-title>{{ m.title || m.original_title }}</mat-card-title>
+      <mat-card-subtitle>{{ m.original_language }}</mat-card-subtitle>
+    </mat-card-header>
+
+    <img
+      mat-card-image
+      src="https://image.tmdb.org/t/p/w500{{ m.backdrop_path }}"
+      alt="Photo"
+    />
+
+    <mat-card-content>
+      <p
+        class="rating badge"
+        [ngClass]="{
+          'badge-success': m.vote_average >= 7,
+          'badge-warning': m.vote_average >= 6 && m.vote_average < 7,
+          'badge-danger': m.vote_average < 6
+        }"
+      >
+        {{ m.vote_average }}
+      </p>
+    </mat-card-content>
+    <mat-card-actions class="d-flex justify-content-between">
+      <button mat-raised-button color="primary">edit</button>
+      <button mat-raised-button color="warn">delete</button>
+    </mat-card-actions>
+  </mat-card>
+</div>

@@ -1,0 +1,23 @@
+<div class="container">
+  <div class="row">
+    <div class="col-md-4" *ngFor="let card of cardrr">
+      <app-card [c]="card"></app-card>
+    </div>
+  </div>
+</div>
+
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-md-4 mt-2" *ngFor="let movie of moviearr">
+      <app-movie [m]="movie"></app-movie>
+    </div>
+  </div>
+</div>
+
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-12" *ngFor="let mobile of mobilearr">
+      <app-mobile [b]="mobile"></app-mobile>
+    </div>
+  </div>
+</div>
